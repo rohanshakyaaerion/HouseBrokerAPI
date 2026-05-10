@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/HouseBrokerApplication.UnitTests/HouseBrokerApplication.UnitTests.csproj" />
+  </Folder>
+  <Project Path="HouseBrokerApplication.API/HouseBrokerApplication.API.csproj" />
+  <Project Path="HouseBrokerApplication.Application/HouseBrokerApplication.Application.csproj" />
+  <Project Path="HouseBrokerApplication.Domain/HouseBrokerApplication.Domain.csproj" />
+  <Project Path="HouseBrokerApplication.Infrastructure/HouseBrokerApplication.Infrastructure.csproj" />
+</Solution>
